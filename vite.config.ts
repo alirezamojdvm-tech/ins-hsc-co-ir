@@ -3,12 +3,19 @@ import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
+import seoFiles from 'vite-plugin-seo-files';
 
 export default defineConfig(() => {
   return {
     plugins: [
       react(),
       tailwindcss(),
+      // ✅ تولید خودکار sitemap.xml و robots.txt در زمان build
+      seoFiles({
+        siteUrl: 'https://ins.hsc-co.ir',
+        generateSitemap: true,
+        generateRobots: true,
+      }),
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.

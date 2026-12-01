@@ -1,0 +1,1 @@
+export default ['/','/about','/contact','/service/liability','/service/employer-liability','/service/medical-liability','/service/fire','/service/life','/service/travel','/service/health','/service/funds','/service/energy','/service/local']; 
